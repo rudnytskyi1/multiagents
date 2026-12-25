@@ -1,16 +1,19 @@
 @echo off
-rem multiagents CLI for cmd/PowerShell on Windows (Git Bash uses the sibling "multiagents" script).
-rem Pick the interpreter first, then run exactly once: a failing run must not be retried with
-rem another Python (a failed worker round would be paid for twice).
 setlocal
-set "MA=%~dp0..\worker\multiagents.py"
-py -3 -c "import sys; sys.exit(0 if sys.version_info >= (3, 9) else 1)" >nul 2>nul && goto use_py
-python -c "import sys; sys.exit(0 if sys.version_info >= (3, 9) else 1)" >nul 2>nul && goto use_python
-echo multiagents: Python 3.9+ not found (tried py -3 and python) 1>&2
-exit /b 2
+set "probe=import sys; sys.exit(sys.version_info < (3, 9))"
+for %%I in (py.exe) do set "launcher=%%~$PATH:I"
+if defined launcher (
+    "%launcher%" -3 -c "%probe%" >nul 2>&1 && goto use_py
+)
+for %%I in (python.exe) do set "launcher=%%~$PATH:I"
+if defined launcher (
+    "%launcher%" -c "%probe%" >nul 2>&1 && goto use_python
+)
+echo multiagents: Python 3.9 or newer is needed. 1>&2
+exit /b 1
 :use_py
-py -3 "%MA%" %*
+"%launcher%" -3 "%~dp0..\multiagents" %*
 exit /b %errorlevel%
 :use_python
-python "%MA%" %*
+"%launcher%" "%~dp0..\multiagents" %*
 exit /b %errorlevel%

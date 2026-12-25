@@ -1,17 +1,22 @@
 {
   "name": "multiagents",
+  "description": "Let Claude lead other coding agents.",
   "owner": {
     "name": "rudnytskyi1"
-  },
-  "metadata": {
-    "description": "Lead/worker team for Claude Code: your Claude session plans and reviews, DeepSeek workers (Fireworks, Hive or api.deepseek.com) do the coding."
   },
   "plugins": [
     {
       "name": "multiagents",
       "source": "./",
-      "description": "Your Claude session leads (plans, reviews code and UI); DeepSeek workers (Fireworks, Hive or api.deepseek.com) write, test, and fix the code.",
-      "version": "0.4.0"
+      "description": "Claude plans and checks. Codex, Google Antigravity or your own model writes and reviews the code.",
+      "version": "0.5.0",
+      "author": {
+        "name": "rudnytskyi1"
+      },
+      "homepage": "https://github.com/rudnytskyi1/multiagents",
+      "license": "MIT",
+      "category": "development",
+      "keywords": ["codex", "antigravity", "gemini", "multi-agent", "orchestration", "code-review", "git-worktree"]
     }
   ]
 }

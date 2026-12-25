@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="392" viewBox="0 0 480 392" role="img" aria-labelledby="title">
+  <title id="title">A shortened Claude Code session: Claude writes the task, Codex writes the CSV export, Antigravity approves it, Claude checks the diff, runs the tests and merges</title>
+  <style>
+    text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #9da7b3 }
+    .you, .say, .run { fill: #f0f6fc }
+    .run { font-weight: 600 }
+    circle { fill: #d97757 }
+  </style>
+  <rect x=".5" y=".5" width="479" height="391" rx="6" fill="#0d1117" stroke="#3d444d"/>
+  <path d="M1 95V6.5a5.5 5.5 0 0 1 5.5-5.5H473.5a5.5 5.5 0 0 1 5.5 5.5V95z" fill="#1c2128"/>
+  <text class="you" x="24" y="34">&gt;</text>
+  <text class="you" x="42" y="34">/multiagents:lead add CSV export to the orders</text>
+  <text class="you" x="42" y="55">page, like the invoices have. Merge it when you</text>
+  <text class="you" x="42" y="76">are happy with it.</text>
+  <circle cx="28" cy="122.5" r="4"/><text class="say" x="42" y="127">Writing the task file now.</text>
+  <circle cx="28" cy="156.5" r="4"/><text class="run" x="42" y="161">multiagents run &lt; .multiagents/orders-csv.md</text>
+  <text y="182"><tspan x="42">coder</tspan><tspan x="126">codex</tspan><tspan x="236">done</tspan><tspan x="320">41s</tspan><tspan x="362">15k tokens</tspan></text>
+  <text y="203"><tspan x="42">reviewer</tspan><tspan x="126">antigravity</tspan><tspan x="236">approved</tspan><tspan x="320">33s</tspan><tspan x="362">33k tokens</tspan></text>
+  <text x="42" y="224">6 files changed</text>
+  <circle cx="28" cy="253.5" r="4"/><text class="say" x="42" y="258">The diff meets every point in the task, so next</text>
+  <text class="say" x="42" y="279">I'll run the tests in the worker's folder.</text>
+  <circle cx="28" cy="308.5" r="4"/><text class="say" x="42" y="313">All 4 tests pass.</text>
+  <circle cx="28" cy="342.5" r="4"/><text class="run" x="42" y="347">multiagents accept 1</text>
+  <text x="42" y="368">Task 1 merged into main as bccfa6f</text>
+</svg>

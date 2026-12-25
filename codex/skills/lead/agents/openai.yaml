@@ -1,6 +1,0 @@
-interface:
-  display_name: "multiagents lead"
-  short_description: "Lead cheap DeepSeek workers through a coding task"
-  default_prompt: "Use $multiagents:lead to build this with the worker team: "
-policy:
-  allow_implicit_invocation: false
